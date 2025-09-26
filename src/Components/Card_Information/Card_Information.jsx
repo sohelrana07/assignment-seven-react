@@ -1,14 +1,21 @@
 import React from "react";
 import Container from "../Container/Container";
+import { toast } from "react-toastify";
 
-const Card_Information = ({ data }) => {
+const Card_Information = ({ data, inProgress, setInProgress }) => {
   console.log(data);
 
   const { createdAt, customer, description, id, priority, status, title } =
     data;
 
+  const handleProgress = () => {
+    const newProgressData = [...inProgress, data];
+    setInProgress(newProgressData);
+    toast.success("In Progress!");
+  };
+
   return (
-    <div className="bg-white p-4 shadow-md rounded-sm">
+    <div onClick={handleProgress} className="bg-white p-4 shadow-md rounded-sm">
       <div className="flex justify-between items-center">
         <h1 className="font-medium">{title}</h1>
         <h2 className="py-1 px-3 bg-[#B9F8CF] rounded-2xl text-[#0B5E06]">
@@ -24,7 +31,7 @@ const Card_Information = ({ data }) => {
         <div className="flex gap-2.5">
           <p className="text-[#627382] text-sm">{customer}</p>
           <p className="text-[#627382] text-sm">
-            <span>
+            <span className="mr-1">
               <i className="fa-regular fa-calendar"></i>
             </span>
             {createdAt}
