@@ -3,16 +3,18 @@ import Container from "../Container/Container";
 
 const Footer = () => {
   return (
-    <div className="w-full bg-black py-20 px-7 lg:px-0">
+    <div className="w-full bg-black py-20 px-3 lg:px-0 mt-20">
       <Container>
         <div className="text-white grid lg:grid-cols-5 gap-10">
           <div className="space-y-4">
             <h1 className="text-xl font-bold">CS — Ticket System</h1>
-            <p className="text-gray-400 text-justify">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry. Lorem Ipsum has been the industry's standard dummy text
-              ever since the 1500s, when an unknown printer took a galley of
-              type and scrambled it to make a type specimen book.
+            <p className="text-gray-400 text-justify -tracking-widest">
+              It is a modern customer support platform designed to streamline
+              ticket management and improve response efficiency. It provides
+              real-time updates on in-progress and resolved tickets, prioritizes
+              customer requests, and offers detailed insights for support teams.
+              The system ensures a seamless experience for both agents and
+              customers, enhancing overall service quality.
             </p>
           </div>
           <div className="space-y-4">
@@ -43,19 +45,19 @@ const Footer = () => {
             </h3>
             <h3 className="text-gray-400">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
-                <i class="fa-brands fa-linkedin-in"></i>
+                <i className="fa-brands fa-linkedin-in"></i>
               </span>
               @CS — Ticket System
             </h3>
             <h3 className="text-gray-400">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
-                <i class="fa-brands fa-facebook-f"></i>
+                <i className="fa-brands fa-facebook-f"></i>
               </span>
               @CS — Ticket System
             </h3>
             <h3 className="text-gray-400">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
-                <i class="fa-solid fa-envelope"></i>
+                <i className="fa-solid fa-envelope"></i>
               </span>
               support@cst.com
             </h3>
