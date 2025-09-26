@@ -5,7 +5,7 @@ const Navbar = () => {
   return (
     <div className="w-full bg-base-100 shadow-sm">
       <Container>
-        <div className="navbar">
+        <div className="navbar lg:px-0">
           <div className="navbar-start">
             <div className="dropdown">
               <div
