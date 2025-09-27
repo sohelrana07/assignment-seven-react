@@ -1,6 +1,9 @@
+import { toast } from "react-toastify";
+
 const Status_Card = ({ statusData, handleRemoveStatus }) => {
   const handleStatus = () => {
     handleRemoveStatus(statusData.id);
+    toast.success("Completed!");
   };
 
   return (

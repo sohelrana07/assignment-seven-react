@@ -1,4 +1,4 @@
-import { Suspense, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import "./App.css";
 import Banner from "./Components/Banner/Banner";
 import Footer from "./Components/Footer/Footer";
@@ -16,6 +16,13 @@ const ticketPromise = fetchTicket();
 function App() {
   const [inProgress, setInProgress] = useState([]);
   const [resolved, setResolved] = useState([]);
+  const [tickets, setTickets] = useState([]);
+
+
+  useEffect(() => {
+    ticketPromise.then(data => setTickets(data))
+  }, [])
+
 
   const handleRemoveStatus = (id) => {
     const currentData = inProgress.find((card) => card.id === id);
@@ -23,6 +30,9 @@ function App() {
 
     const filterData = inProgress.filter((card) => card.id !== id);
     setInProgress(filterData);
+
+    const filterTickets = tickets.filter((card) => card.id !== id);
+    setTickets(filterTickets);
   };
 
   return (

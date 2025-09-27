@@ -13,6 +13,10 @@ const Issues_management = ({
 }) => {
   const initialData = use(ticketPromise);
 
+
+  
+
+
   return (
     <Container>
       <div className="flex flex-col lg:flex-row items-start gap-4 px-3 lg:px-0">

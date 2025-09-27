@@ -23,14 +23,20 @@ const Card_Information = ({ data, inProgress, setInProgress }) => {
               : "bg-[#B9F8CF]"
           } rounded-2xl text-[#0B5E06] text-sm`}
         >
-          {data.status === "In-Progress" ? '🟡' : '🟢'} {status}
+          {data.status === "In-Progress" ? "🟡" : "🟢"} {status}
         </h2>
       </div>
       <p className="text-[#627382] text-sm mt-2">{description}</p>
       <div className="flex justify-between mt-4">
         <div className="flex gap-2.5">
           <p className="text-[#627382] text-sm">{id}</p>
-          <p className="text-red-500 text-sm">{priority}</p>
+          <p
+            className={`${priority === "HIGH PRIORITY" && "text-red-500"} ${
+              priority === "MEDIUM PRIORITY" && "text-[#FEBB0C]"
+            } ${priority === "LOW PRIORITY" && "text-[#02A53B]"} text-sm`}
+          >
+            {priority}
+          </p>
         </div>
         <div className="flex gap-2.5">
           <p className="text-[#627382] text-sm">{customer}</p>
