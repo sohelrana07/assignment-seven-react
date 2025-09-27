@@ -3,8 +3,6 @@ import Container from "../Container/Container";
 import { toast } from "react-toastify";
 
 const Card_Information = ({ data, inProgress, setInProgress }) => {
-  console.log(data);
-
   const { createdAt, customer, description, id, priority, status, title } =
     data;
 

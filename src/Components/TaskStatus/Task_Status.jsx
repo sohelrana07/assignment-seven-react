@@ -1,8 +1,4 @@
-import React from "react";
-
-const Task_Status = ({ inProgress }) => {
-  console.log(inProgress);
-
+const Task_Status = ({ inProgress, isStatus, handleStatus }) => {
   return (
     <div>
       <h1 className="text-xl font-semibold">Task Status</h1>
@@ -21,9 +17,17 @@ const Task_Status = ({ inProgress }) => {
             className="p-4 mt-4 bg-white shadow-md rounded-sm"
           >
             <h3 className="text-sm font-semibold">{status.title}</h3>
-            <button className="w-full mt-4 btn bg-green-600 text-white font-semibold">
-              Complete
-            </button>
+
+            {isStatus ? (
+              <h2 className="text-green-600 mt-4">✔ Completed</h2>
+            ) : (
+              <button
+                onClick={handleStatus}
+                className="w-full mt-4 btn bg-green-600 text-white font-semibold"
+              >
+                Complete
+              </button>
+            )}
           </div>
         ))
       )}
