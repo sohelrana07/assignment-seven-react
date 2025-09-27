@@ -7,22 +7,28 @@ import Navbar from "./Components/Navbar/Navbar";
 import LoadingSpinner from "./Components/LoadingSpinner/LoadingSpinner";
 import { ToastContainer } from "react-toastify";
 
-const fetchTicket = async () => {
-  const res = await fetch("/Ticket.json");
-  return res.json();
-};
+// const fetchTicket = async () => {
+//   const res = await fetch("/Ticket.json");
+//   return res.json();
+// };
 
-const ticketPromise = fetchTicket();
+// const ticketPromise = fetchTicket();
 function App() {
   const [inProgress, setInProgress] = useState([]);
   const [resolved, setResolved] = useState([]);
   const [tickets, setTickets] = useState([]);
-
+  const [loading, setLoading] = useState(false);
+  console.log(tickets);
 
   useEffect(() => {
-    ticketPromise.then(data => setTickets(data))
-  }, [])
-
+    setLoading(true);
+    fetch("/Ticket.json")
+      .then((res) => res.json())
+      .then((data) => {
+        setTickets(data);
+        setLoading(false);
+      });
+  }, []);
 
   const handleRemoveStatus = (id) => {
     const currentData = inProgress.find((card) => card.id === id);
@@ -41,15 +47,21 @@ function App() {
 
       <Banner inProgress={inProgress} resolved={resolved}></Banner>
 
-      <Suspense fallback={<LoadingSpinner></LoadingSpinner>}>
+      {/* <Suspense fallback={<LoadingSpinner></LoadingSpinner>}> */}
+
+      {loading ? (
+        <LoadingSpinner></LoadingSpinner>
+      ) : (
         <Issues_management
+          tickets={tickets}
           inProgress={inProgress}
-          ticketPromise={ticketPromise}
+          // ticketPromise={ticketPromise}
           setInProgress={setInProgress}
           handleRemoveStatus={handleRemoveStatus}
           resolved={resolved}
         ></Issues_management>
-      </Suspense>
+      )}
+      {/* </Suspense> */}
 
       <Footer></Footer>
 

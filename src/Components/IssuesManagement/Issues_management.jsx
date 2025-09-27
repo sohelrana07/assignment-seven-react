@@ -1,21 +1,18 @@
-import React, { use } from "react";
+// import React, { use } from "react";
 import Card_Information from "../Card_Information/Card_Information";
 import Container from "../Container/Container";
 import Task_Status from "../TaskStatus/Task_Status";
 import Resolved_Status from "../ResolvedStatus/Resolved_Status";
 
 const Issues_management = ({
-  ticketPromise,
+  // ticketPromise,
+  tickets,
   inProgress,
   setInProgress,
   handleRemoveStatus,
   resolved,
 }) => {
-  const initialData = use(ticketPromise);
-
-
-  
-
+  // const initialData = use(ticketPromise);
 
   return (
     <Container>
@@ -24,7 +21,7 @@ const Issues_management = ({
           <h1 className="text-xl font-semibold col-span-full">
             Customer Tickets
           </h1>
-          {initialData.map((data) => (
+          {tickets.map((data) => (
             <Card_Information
               key={data.id}
               inProgress={inProgress}
