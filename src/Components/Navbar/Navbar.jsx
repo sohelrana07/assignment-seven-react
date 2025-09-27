@@ -7,7 +7,7 @@ const Navbar = () => {
       <Container>
         <div className="navbar lg:px-0">
           <div className="navbar-start">
-            <div className="dropdown">
+            <div className="dropdown text-black">
               <div
                 tabIndex={0}
                 role="button"
@@ -31,7 +31,7 @@ const Navbar = () => {
               </div>
               <ul
                 tabIndex={0}
-                className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow font-medium"
+                className="menu menu-sm dropdown-content bg-white rounded-box z-1 mt-3 w-52 p-2 shadow font-medium"
               >
                 <li>
                   <a href="#">Home</a>
@@ -53,10 +53,12 @@ const Navbar = () => {
                 </li>
               </ul>
             </div>
-            <a className="text-lg lg:text-2xl font-bold">CS — Ticket System</a>
+            <a className="text-lg text-black lg:text-2xl font-bold">
+              CS — Ticket System
+            </a>
           </div>
           <div className="navbar-end ">
-            <ul className="menu font-medium menu-horizontal px-1 hidden lg:flex">
+            <ul className="menu font-medium menu-horizontal px-1 text-black hidden lg:flex">
               <li>
                 <a href="#">Home</a>
               </li>
@@ -76,7 +78,7 @@ const Navbar = () => {
                 <a href="#">Contact</a>
               </li>
             </ul>
-            <button className="ml-1.5 btn bg-gradient-to-br from-[#632EE3] to-[#9F62F2] text-white flex items-center">
+            <button className="ml-1.5 btn border-0 shadow-none bg-gradient-to-br from-[#632EE3] to-[#9F62F2] text-white flex items-center">
               <span>+</span> <span>New Ticket</span>
             </button>
           </div>

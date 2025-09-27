@@ -22,7 +22,7 @@ const Card_Information = ({ data, inProgress, setInProgress }) => {
   return (
     <div onClick={handleProgress} className="bg-white p-4 shadow-md rounded-sm">
       <div className="flex justify-between items-center">
-        <h1 className="font-medium">{title}</h1>
+        <h1 className="text-black font-medium">{title}</h1>
         <h2
           className={`py-1 px-3 ${
             data.status === "In-Progress"
