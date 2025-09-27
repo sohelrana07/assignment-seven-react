@@ -1,16 +1,17 @@
-import React, { use, useState } from "react";
+import React, { use } from "react";
 import Card_Information from "../Card_Information/Card_Information";
 import Container from "../Container/Container";
 import Task_Status from "../TaskStatus/Task_Status";
+import Resolved_Status from "../ResolvedStatus/Resolved_Status";
 
-const Issues_management = ({ ticketPromise, inProgress, setInProgress }) => {
+const Issues_management = ({
+  ticketPromise,
+  inProgress,
+  setInProgress,
+  handleRemoveStatus,
+  resolved,
+}) => {
   const initialData = use(ticketPromise);
-
-  const [isStatus, setStatus] = useState(false);
-
-  const handleStatus = () => {
-    setStatus(true);
-  };
 
   return (
     <Container>
@@ -32,15 +33,23 @@ const Issues_management = ({ ticketPromise, inProgress, setInProgress }) => {
         <div className="w-full lg:w-[27%]">
           <Task_Status
             inProgress={inProgress}
-            isStatus={isStatus}
-            handleStatus={handleStatus}
+            handleRemoveStatus={handleRemoveStatus}
           ></Task_Status>
 
-          <div className="bg-white p-4 shadow-md rounded-sm mt-10">
+          <div className="bg-white py-4 px-4 shadow-md rounded-sm mt-10">
             <h1 className="text-xl font-semibold">Resolved Task</h1>
-            <div className="py-4">
-              <p className="text-[#627382] text-sm">No resolved tasks yet.</p>
-            </div>
+            {resolved.length === 0 ? (
+              <div className="py-3">
+                <p className="text-[#627382] text-sm">No resolved tasks yet.</p>
+              </div>
+            ) : (
+              resolved.map((resolvedData) => (
+                <Resolved_Status
+                  key={resolvedData.id}
+                  resolvedData={resolvedData}
+                ></Resolved_Status>
+              ))
+            )}
           </div>
         </div>
       </div>

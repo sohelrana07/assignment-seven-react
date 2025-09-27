@@ -15,19 +15,29 @@ const fetchTicket = async () => {
 const ticketPromise = fetchTicket();
 function App() {
   const [inProgress, setInProgress] = useState([]);
-  console.log(inProgress);
+  const [resolved, setResolved] = useState([]);
+
+  const handleRemoveStatus = (id) => {
+    const currentData = inProgress.find((card) => card.id === id);
+    setResolved([...resolved, currentData]);
+
+    const filterData = inProgress.filter((card) => card.id !== id);
+    setInProgress(filterData);
+  };
 
   return (
     <>
       <Navbar></Navbar>
 
-      <Banner inProgress={inProgress}></Banner>
+      <Banner inProgress={inProgress} resolved={resolved}></Banner>
 
       <Suspense fallback={<LoadingSpinner></LoadingSpinner>}>
         <Issues_management
           inProgress={inProgress}
           ticketPromise={ticketPromise}
           setInProgress={setInProgress}
+          handleRemoveStatus={handleRemoveStatus}
+          resolved={resolved}
         ></Issues_management>
       </Suspense>
 

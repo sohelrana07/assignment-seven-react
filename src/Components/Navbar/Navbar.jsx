@@ -3,7 +3,7 @@ import Container from "../Container/Container";
 
 const Navbar = () => {
   return (
-    <div className="w-full bg-base-100 shadow-sm">
+    <div className="w-full bg-white shadow-sm">
       <Container>
         <div className="navbar lg:px-0">
           <div className="navbar-start">

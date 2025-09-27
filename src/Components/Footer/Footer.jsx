@@ -19,48 +19,48 @@ const Footer = () => {
           </div>
           <div className="space-y-4">
             <h3 className="text-xl font-medium">Company</h3>
-            <h3 className="text-gray-400">About Us</h3>
-            <h3 className="text-gray-400">Our Mission</h3>
-            <h3 className="text-gray-400">Contact Saled</h3>
+            <h5 className="text-gray-400 hover:underline">About Us</h5>
+            <h5 className="text-gray-400 hover:underline">Our Mission</h5>
+            <h5 className="text-gray-400 hover:underline">Contact Saled</h5>
           </div>
           <div className="space-y-4">
             <h3 className="text-xl font-medium">Services</h3>
-            <h3 className="text-gray-400">Products & Services</h3>
-            <h3 className="text-gray-400">Customer Stories</h3>
-            <h3 className="text-gray-400">Download Apps</h3>
+            <h5 className="text-gray-400 hover:underline">Products & Services</h5>
+            <h5 className="text-gray-400 hover:underline">Customer Stories</h5>
+            <h5 className="text-gray-400 hover:underline">Download Apps</h5>
           </div>
           <div className="space-y-4">
             <h3 className="text-xl font-medium">Information</h3>
-            <h3 className="text-gray-400">Privacy Policy</h3>
-            <h3 className="text-gray-400">Terms & Conditions</h3>
-            <h3 className="text-gray-400">Join Us</h3>
+            <h5 className="text-gray-400 hover:underline">Privacy Policy</h5>
+            <h5 className="text-gray-400 hover:underline">Terms & Conditions</h5>
+            <h5 className="text-gray-400 hover:underline">Join Us</h5>
           </div>
           <div className="space-y-4">
             <h3 className="text-xl font-medium">Social Links</h3>
-            <h3 className="text-gray-400">
+            <h5 className="text-gray-400 hover:underline">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
                 <i className="fa-brands fa-x-twitter"></i>
               </span>
               @CS — Ticket System
-            </h3>
-            <h3 className="text-gray-400">
+            </h5>
+            <h5 className="text-gray-400 hover:underline">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
                 <i className="fa-brands fa-linkedin-in"></i>
               </span>
               @CS — Ticket System
-            </h3>
-            <h3 className="text-gray-400">
+            </h5>
+            <h5 className="text-gray-400 hover:underline">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
                 <i className="fa-brands fa-facebook-f"></i>
               </span>
               @CS — Ticket System
-            </h3>
-            <h3 className="text-gray-400">
+            </h5>
+            <h5 className="text-gray-400 hover:underline">
               <span className="bg-white p-1 rounded-full mr-1.5 text-black">
                 <i className="fa-solid fa-envelope"></i>
               </span>
               support@cst.com
-            </h3>
+            </h5>
           </div>
           <p className="pt-20 text-center col-span-full">
             © 2025 CS — Ticket System. All rights reserved.

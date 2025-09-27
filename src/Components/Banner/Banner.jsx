@@ -2,7 +2,7 @@ import React from "react";
 import bannerImg from "../../assets/vector1.png";
 import Container from "../Container/Container";
 
-const Banner = ({ inProgress }) => {
+const Banner = ({ inProgress, resolved }) => {
   return (
     <div>
       <Container>
@@ -39,7 +39,7 @@ const Banner = ({ inProgress }) => {
             />
             <div className="z-10">
               <h2 className="text-xl">Resolved</h2>
-              <h1 className="text-4xl font-semibold mt-3">0</h1>
+              <h1 className="text-4xl font-semibold mt-3">{resolved.length}</h1>
             </div>
           </div>
         </div>
