@@ -1,18 +1,16 @@
-// import React, { use } from "react";
+
 import Card_Information from "../Card_Information/Card_Information";
 import Container from "../Container/Container";
 import Task_Status from "../TaskStatus/Task_Status";
 import Resolved_Status from "../ResolvedStatus/Resolved_Status";
 
 const Issues_management = ({
-  // ticketPromise,
   tickets,
   inProgress,
   setInProgress,
   handleRemoveStatus,
   resolved,
 }) => {
-  // const initialData = use(ticketPromise);
 
   return (
     <Container>

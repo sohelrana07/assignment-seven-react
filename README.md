@@ -10,7 +10,7 @@ State হলো একটা অবস্থা যার উপর নির্
 
 ## Answer to question no. 3
 
-UseState হলো একধরনের Function, যা React আমাদের কে প্রদান করে এবং এটাকে আমরা Hook বলি। এটাতে Functionally একটা State এবং State কে change করতে SetState নামে একটা Function থাকে। এবং Intiali ডাটা set করার জন্য একটা Function থাকে। যার পেটের ভিতরেই State, SetState থাকে।
+UseState হলো একধরনের Function, যা React আমাদের কে প্রদান করে এবং এটাকে আমরা Hook বলি। এটাতে Functionally একটা State এবং State কে change করতে SetState নামে একটা Function থাকে। এবং Initially ডাটা set করার জন্য একটা Function থাকে। যার পেটের ভিতরেই State, SetState থাকে।
 
 ## Answer to question no. 4
 

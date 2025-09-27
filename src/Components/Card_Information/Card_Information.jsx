@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Container from "../Container/Container";
 import { toast } from "react-toastify";
 
@@ -6,10 +6,17 @@ const Card_Information = ({ data, inProgress, setInProgress }) => {
   const { createdAt, customer, description, id, priority, status, title } =
     data;
 
+  const [disable, setDisable] = useState(false);
+
   const handleProgress = () => {
+    if (disable) {
+      toast.warning("Complaint is already in Progress!");
+      return;
+    }
     const newProgressData = [...inProgress, data];
     setInProgress(newProgressData);
     toast.success("In Progress!");
+    setDisable(true);
   };
 
   return (
